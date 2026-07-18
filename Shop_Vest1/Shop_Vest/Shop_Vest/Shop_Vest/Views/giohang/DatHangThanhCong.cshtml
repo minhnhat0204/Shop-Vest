@@ -1,0 +1,134 @@
+﻿@{
+    Layout = "~/Views/_LayoutChung.cshtml";
+    var hoaDon = (Shop_Vest.Models.HOADON)ViewBag.HoaDon;
+}
+
+<style>
+    .success-container {
+        max-width: 800px;
+        margin: 80px auto;
+        padding: 40px;
+        background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+        border-radius: 20px;
+        border: 2px solid #d4af37;
+        box-shadow: 0 20px 60px rgba(212, 175, 55, 0.3);
+        text-align: center;
+    }
+
+    .success-icon {
+        font-size: 5rem;
+        color: #d4af37;
+        margin-bottom: 20px;
+        animation: scaleIn 0.5s ease;
+    }
+
+    @@keyframes scaleIn {
+        from {
+            transform: scale(0);
+        }
+
+        to {
+            transform: scale(1);
+        }
+    }
+
+    .success-title {
+        font-family: 'Playfair Display', serif;
+        color: #d4af37;
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+
+    .success-message {
+        color: #e0e0e0;
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+        line-height: 1.8;
+    }
+
+    .order-info {
+        background: rgba(212, 175, 55, 0.05);
+        border: 2px solid #d4af37;
+        border-radius: 15px;
+        padding: 30px;
+        margin: 30px 0;
+        text-align: left;
+    }
+
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+        border-bottom: 1px solid #444;
+        color: #e0e0e0;
+    }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+    .info-label {
+        font-weight: 600;
+        color: #d4af37;
+    }
+
+    .btn-home {
+        background: linear-gradient(135deg, #d4af37, #c19b2f);
+        color: #000;
+        padding: 18px 50px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 1.1rem;
+        text-decoration: none;
+        display: inline-block;
+        margin-top: 30px;
+        transition: all 0.3s;
+        box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+    }
+
+        .btn-home:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.6);
+        }
+</style>
+
+<div class="success-container">
+    <i class="bi bi-check-circle-fill success-icon"></i>
+    <h1 class="success-title">Đặt Hàng Thành Công!</h1>
+    <p class="success-message">
+        Cảm ơn bạn đã tin tưởng và đặt hàng tại cửa hàng chúng tôi.<br />
+        Đơn hàng của bạn đang được xử lý.
+    </p>
+
+    @if (hoaDon != null)
+    {
+        <div class="order-info">
+            <div class="info-row">
+                <span class="info-label">Mã Đơn Hàng:</span>
+                <span><strong>#@hoaDon.MAHD</strong></span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Ngày Đặt:</span>
+                <span>@hoaDon.NGAYBAN.Value.ToString("dd/MM/yyyy HH:mm")</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Tổng Thanh Toán:</span>
+                <span><strong style="color: #d4af37;">@hoaDon.THANHTOAN.Value.ToString("N0") đ</strong></span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">Trạng Thái:</span>
+                <span style="color: #ffb84d;">@hoaDon.TRANGTHAI</span>
+            </div>
+        </div>
+    }
+
+    <p style="color: #aaa; font-size: 0.95rem;">
+        <i class="bi bi-info-circle-fill"></i>
+        Chúng tôi sẽ liên hệ với bạn trong thời gian sớm nhất để xác nhận đơn hàng.
+    </p>
+
+    <a href="@Url.Action("TrangChu", "SanPham")" class="btn-home">
+        <i class="bi bi-house-door-fill"></i> Về Trang Chủ
+    </a>
+</div>

@@ -1,0 +1,232 @@
+﻿@model Shop_Vest.Models.SANPHAM
+@{
+    ViewBag.Title = "Thêm Sản Phẩm Mới";
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+    /* Tổng thể */
+    .admin-container {
+        padding: 50px 0;
+        background-color: #121212; /* Nền tối */
+        min-height: 100vh;
+        color: #e0e0e0;
+    }
+
+    /* Card chứa form */
+    .card-luxury {
+        background: #1e1e1e;
+        border: 1px solid #333;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        overflow: hidden;
+    }
+
+    .card-header-luxury {
+        background: linear-gradient(135deg, #d4af37 0%, #c5a028 100%);
+        padding: 20px;
+        text-align: center;
+    }
+
+    .card-header-luxury h4 {
+        margin: 0;
+        color: #000;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .card-body-luxury {
+        padding: 40px;
+    }
+
+    /* Input Styling */
+    .form-label {
+        color: #d4af37; /* Màu vàng kim */
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .form-control, .form-select {
+        background-color: #2d2d2d;
+        border: 1px solid #444;
+        color: #fff;
+        border-radius: 8px;
+        padding: 12px;
+        transition: all 0.3s;
+    }
+
+    .form-control:focus, .form-select:focus {
+        background-color: #333;
+        border-color: #d4af37;
+        box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+        color: #fff;
+    }
+
+    /* Upload ảnh & Preview */
+    .upload-box {
+        border: 2px dashed #444;
+        border-radius: 10px;
+        padding: 20px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s;
+        position: relative;
+    }
+
+    .upload-box:hover {
+        border-color: #d4af37;
+        background-color: #252525;
+    }
+
+    #previewImg {
+        max-width: 100%;
+        max-height: 200px;
+        border-radius: 8px;
+        display: none; /* Ẩn mặc định */
+        margin-top: 10px;
+        border: 1px solid #d4af37;
+    }
+
+    .upload-icon {
+        font-size: 40px;
+        color: #666;
+        margin-bottom: 10px;
+    }
+
+    /* Nút bấm */
+    .btn-luxury {
+        background: linear-gradient(45deg, #d4af37, #f1c40f);
+        color: #000;
+        font-weight: bold;
+        padding: 12px 40px;
+        border: none;
+        border-radius: 50px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        transition: transform 0.2s, box-shadow 0.2s;
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .btn-luxury:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+        color: #000;
+    }
+
+    /* Validation Error */
+    .field-validation-error {
+        color: #ff6b6b;
+        font-size: 0.85rem;
+        margin-top: 5px;
+        display: block;
+    }
+</style>
+
+<div class="admin-container">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-10 col-lg-8">
+                
+                @using (Html.BeginForm("CreateOnSubmit", "SanPham", FormMethod.Post, new { enctype = "multipart/form-data" }))
+                {
+                    @Html.AntiForgeryToken()
+                    
+                    <div class="card-luxury">
+                        <div class="card-header-luxury">
+                            <h4><i class="fas fa-plus-circle"></i> Thêm Sản Phẩm Mới</h4>
+                        </div>
+
+                        <div class="card-body-luxury">
+                            @Html.ValidationSummary(true, "", new { @class = "text-danger mb-3" })
+
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="mb-4">
+                                        <label class="form-label"><i class="fas fa-tag"></i> Tên sản phẩm</label>
+                                        @Html.EditorFor(model => model.TENSP, new { htmlAttributes = new { @class = "form-control", @placeholder = "Nhập tên vest..." } })
+                                        @Html.ValidationMessageFor(model => model.TENSP)
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label class="form-label"><i class="fas fa-layer-group"></i> Danh mục</label>
+                                        @Html.DropDownListFor(model => model.MADM, ViewBag.LoaiSP as SelectList, "-- Chọn danh mục --", new { @class = "form-control form-select" })
+                                        @Html.ValidationMessageFor(model => model.MADM)
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label class="form-label"><i class="fas fa-globe-asia"></i> Xuất xứ</label>
+                                        @Html.EditorFor(model => model.XUATXU, new { htmlAttributes = new { @class = "form-control", @placeholder = "Vd: Việt Nam, Ý..." } })
+                                        @Html.ValidationMessageFor(model => model.XUATXU)
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label class="form-label"><i class="fas fa-money-bill-wave"></i> Giá bán (VNĐ)</label>
+                                        @Html.EditorFor(model => model.GIA, new { htmlAttributes = new { @class = "form-control", @type = "number", @placeholder = "0" } })
+                                        @Html.ValidationMessageFor(model => model.GIA)
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="mb-4">
+                                        <label class="form-label"><i class="fas fa-align-left"></i> Mô tả chi tiết</label>
+                                        @Html.TextAreaFor(model => model.MOTA, new { @class = "form-control", @rows = "4", @placeholder = "Mô tả chất liệu, kiểu dáng..." })
+                                        @Html.ValidationMessageFor(model => model.MOTA)
+                                    </div>
+
+                                    <div class="mb-4">
+                                        <label class="form-label"><i class="fas fa-image"></i> Ảnh sản phẩm</label>
+                                        
+                                        <div class="upload-box" onclick="document.getElementById('fileInput').click();">
+                                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                                            <p class="text-muted mb-0">Nhấn để chọn ảnh</p>
+                                            <input type="file" name="fileupload" id="fileInput" style="display:none;" onchange="previewImage(this);" />
+                                            
+                                            <img id="previewImg" src="#" alt="Ảnh xem trước" />
+                                        </div>
+                                        @Html.ValidationMessageFor(model => model.HINHANH)
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row mt-3">
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-luxury">
+                                        <i class="fas fa-check"></i> Xác Nhận Thêm Mới
+                                    </button>
+                                    <div class="mt-3">
+                                        <a href="@Url.Action("Index", "SanPham")" class="text-muted text-decoration-none">
+                                            <i class="fas fa-arrow-left"></i> Quay lại danh sách
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function previewImage(input) {
+        if (input.files && input.files[0]) {
+            var reader = new FileReader();
+
+            reader.onload = function (e) {
+                var img = document.getElementById('previewImg');
+                img.src = e.target.result;
+                img.style.display = 'block'; // Hiện ảnh lên
+                
+                // Ẩn icon upload đi cho đỡ rối (tùy chọn)
+                document.querySelector('.upload-icon').style.display = 'none';
+            }
+
+            reader.readAsDataURL(input.files[0]);
+        }
+    }
+</script>

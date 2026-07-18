@@ -1,0 +1,58 @@
+﻿@{
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+@model Shop_Vest.Models.DANGNHAP
+<div class="auth-container">
+    <div class="auth-card">
+        <h2 class="auth-title">ĐĂNG KÝ TÀI KHOẢN</h2>
+
+        @if (!string.IsNullOrEmpty(ViewBag.ThongBao))
+        {
+            <div class="alert-message @(ViewBag.ThongBao.Contains("thành công") ? "" : "alert-error")">
+                @ViewBag.ThongBao
+            </div>
+        }
+
+        @using (Html.BeginForm("DangKy", "DangNhap", FormMethod.Post, new { @class = "auth-form" }))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.EMAIL, "EMAIL")
+                @Html.TextBoxFor(m => m.EMAIL, new
+                {
+                    @class = "form-control",
+                    placeholder = "Nhập địa chỉ email",
+                    required = "required",
+                    type = "email"
+                })
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.MATKHAU, "MẬT KHẨU")
+                @Html.PasswordFor(m => m.MATKHAU, new
+                {
+                    @class = "form-control",
+                    placeholder = "Nhập mật khẩu",
+                    required = "required"
+                })
+            </div>
+
+            <div class="form-group">
+                <label for="NhapLaiMatKhau">NHẬP LẠI MẬT KHẨU</label>
+                <input type="password"
+                       name="NhapLaiMatKhau"
+                       id="NhapLaiMatKhau"
+                       class="form-control"
+                       placeholder="Nhập lại mật khẩu"
+                       required />
+            </div>
+
+            <button type="submit" class="btn-auth">ĐĂNG KÝ</button>
+        }
+        <div class="auth-link">
+            Đã có tài khoản?
+            <a href="@Url.Action("DangNhap", "DangNhap")">Đăng nhập ngay</a>
+        </div>
+    </div>
+</div>

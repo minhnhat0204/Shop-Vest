@@ -1,0 +1,43 @@
+﻿@using System.Globalization
+@model List<Shop_Vest.Models.SANPHAM>
+
+@{
+    ViewBag.Title = "Sản Phẩm";
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+
+<link href="~/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+<link href="~/content/Site.css" rel="stylesheet" />
+
+<div class="row">
+    @foreach (var item in Model)
+    {
+        <div class="col-md-3 col-sm-6 mb-4">
+            <div class="product-card">
+
+                <div class="product-img-wrap">
+                    <img src="@Url.Content("~/Images/" + item.HINHANH)" alt="@item.TENSP">
+
+                    @if (item.GIA > 3000000)
+                    {
+                        <span class="badge-hot">HOT</span>
+                    }
+                </div>
+
+                <div class="product-info">
+                    <h3>@item.TENSP</h3>
+
+                    <div class="price">
+                        <span class="current">
+                            @item.GIA.Value.ToString("N0", new CultureInfo("en-US")) vnđ
+                        </span>
+                    </div>
+
+                    <a href="@Url.Action("ChiTietSanPham", "SanPham", new { masp = item.MASP })" class="btn btn-sm" style="border: 1px solid #ffffff; color: #ffffff; margin-top: 10px; letter-spacing: 1px; border-radius: 0;">
+                        XEM CHI TIẾT
+                    </a>
+                </div>
+            </div>
+        </div>
+    }
+</div>

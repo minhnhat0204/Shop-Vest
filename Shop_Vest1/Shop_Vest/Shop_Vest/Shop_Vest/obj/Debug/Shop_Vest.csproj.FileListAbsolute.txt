@@ -1,0 +1,109 @@
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll.config
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\Shop_Vest.pdb
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Razor.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Deployment.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Razor.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Razor.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Deployment.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Razor.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Project\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.pdb
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll.config
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\Shop_Vest.pdb
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Razor.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Deployment.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Razor.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Razor.xml
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.xml
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Deployment.xml
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Webpages.Razor.xml
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.xml
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.xml
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.AssemblyReference.cache
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.CoreCompileInputs.cache
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.Up2Date
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.pdb
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\Microsoft.Web.Infrastructure.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.dll
+D:\2001230724_HuynhMinhQuan\LTWeb\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll.config
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.pdb
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Razor.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Razor.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Razor.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Razor.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.xml
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.AssemblyReference.cache
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.CoreCompileInputs.cache
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.CopyComplete
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.dll
+C:\Users\Minh Nhat\Downloads\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.pdb
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll.config
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.pdb
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Razor.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Razor.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Razor.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Razor.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.xml
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.AssemblyReference.cache
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.CoreCompileInputs.cache
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.CopyComplete
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.dll
+C:\Users\Minh Nhat\Downloads\Nhom_13_ShopVest\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.pdb
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.pdb
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.AssemblyReference.cache
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.CoreCompileInputs.cache
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll.config
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\Shop_Vest.pdb
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\Microsoft.Web.Infrastructure.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Razor.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Deployment.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Razor.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.dll
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Helpers.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Mvc.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.Razor.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Deployment.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\System.Web.WebPages.Razor.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\bin\WebMatrix.Data.xml
+C:\LEARNING CODE\Visual 2013\Lập trình web\Shop_Vest1\Shop_Vest\Shop_Vest\Shop_Vest\obj\Debug\Shop_Vest.csproj.Up2Date

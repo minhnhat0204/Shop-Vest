@@ -1,0 +1,85 @@
+﻿@model Shop_Vest.Models.danhsachgiohang
+@using System.Globalization
+@{
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+<h2 class="mb-4">Giỏ hàng của bạn</h2>
+<div class="row" style="color:black;font-weight:bold">
+    <div class="col-lg-8">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr class="table-light">
+                            <th scope="col">Sản phẩm</th>
+                            <th scope="col" class="text-center">Giá</th>
+                            <th scope="col" class="text-center">Số lượng</th>
+                            <th scope="col" class="text-end">Tổng cộng</th>
+                            <th scope="col" class="text-center">Xóa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.list)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="@Url.Content("~/Images/" + item.hinhanh)" class="me-3" alt="@item.masp" width="50" height="50">
+                                        <span class="fw-bold mb-5" style="margin-left:35px">@item.tensp</span>
+                                    </div>
+
+                                </td>
+                                <td class="text-center mt-3">@(item.gia.ToString("N0", new CultureInfo("en-US")))VNĐ</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("UpdateSL", "giohang", new {id = item.masp, type = -1 })" class="btn btn-sm btn-outline-danger"
+                                       style="padding: 5px 15px; margin: 5px;">-</a>
+                                    <b>@item.soluong</b>
+                                    <a href="@Url.Action("UpdateSL", "giohang", new { id = item.masp, type = 1 })" class="btn btn-sm btn-outline-success"
+                                       style="padding: 5px 15px; margin: 5px;">+</a>
+                                </td>
+                                <td class="text-end fw-bold">@(item.thanhtien.ToString("N0", new CultureInfo("en-US")))VNĐ</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("RemoveFromCart", "giohang", new { id = item.masp })" class="btn btn-sm btn-outline-danger">Xóa</a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                    <a href="@Url.Action("SanPham", "SanPham")" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-left"></i> Tiếp tục mua sắm
+                    </a>
+                    <button class="btn btn-outline-secondary">Cập nhật Giỏ hàng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-secondary text-white fw-bold">
+                Tóm tắt đơn hàng
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tổng tiền hàng:</span>
+                    <span class="fw-bold">@(Model.tongThanhTien().ToString("N0", new CultureInfo("en-US")))đ</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Phí vận chuyển:</span>
+                    <span class="fw-bold">30,000đ</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-3 text-danger fs-5">
+                    <span class="fw-bold">THANH TOÁN:</span>
+                    <span class="fw-bold">@((Model.tongThanhTien() + 30000).ToString("N0", new CultureInfo("en-US")))đ</span>
+                </div>
+                <a href="@Url.Action("Checkout", "giohang")" class="btn btn-success w-100 btn-lg">
+                    Tiến hành Thanh toán
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+

@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 12, 10" name="QuanLyCuaHang">
+  <DataContextMoniker Name="/QuanLyCuaHangDataContext" />
+  <nestedChildShapes>
+    <classShape Id="5c844874-2810-40ad-9d27-0754c7d7e875" absoluteBounds="0.75, 4.75, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/CHITIETHOADON" />
+      <nestedChildShapes>
+        <elementListCompartment Id="04a80cf3-c0db-4578-b293-2e91dfa06ade" absoluteBounds="0.765, 5.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="77e2e3e9-832b-4d78-af5e-bc54c4a1c7c8" absoluteBounds="3.75, 4.75, 2, 1.7708968098958327">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/SUKIEN" />
+      <nestedChildShapes>
+        <elementListCompartment Id="208cd53a-d6e6-446e-9b3e-ca56eb26dcbd" absoluteBounds="3.765, 5.21, 1.9700000000000002, 1.2108968098958333" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5f2c2bf2-03d4-475d-b04b-1840e6c0359c" absoluteBounds="6.75, 0.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/DANGNHAP" />
+      <nestedChildShapes>
+        <elementListCompartment Id="11061c4e-d776-4054-bc0b-53a9d93c7671" absoluteBounds="6.765, 1.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="076ba157-71ad-42a8-afb5-719ef1fcd317" absoluteBounds="0.75, 1.375, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/DANHMUC" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c626171c-8837-49bd-bdab-691104078c7d" absoluteBounds="0.765, 1.835, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a6a5f51d-80b4-44d6-a801-9699ae4ebff5" absoluteBounds="6.75, 3.75, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/DATLICH" />
+      <nestedChildShapes>
+        <elementListCompartment Id="87e5819c-0046-4b7e-af8c-c9ddd8568a43" absoluteBounds="6.765, 4.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4d450917-7f97-4419-9484-e816c5d5cece" absoluteBounds="6.75, 6.75, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/HOADON" />
+      <nestedChildShapes>
+        <elementListCompartment Id="c1b127de-1b8f-46ba-9e0e-97bb0e21eca2" absoluteBounds="6.765, 7.21, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6802f7e8-f3bb-40a4-95e2-f5439a65fd54" absoluteBounds="0.75, 7.75, 2, 1.9631982421874996">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/KHACHHANG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="38dd39aa-98f0-415c-aaf5-d91accf00ad9" absoluteBounds="0.765, 8.21, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="9492c4b8-27e7-4384-8aee-f059989b6a13" absoluteBounds="9.75, 0.75, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/LIENHE" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a91855e8-4327-4162-affe-4423f2d0adcd" absoluteBounds="9.765, 1.21, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="889c7ab3-58be-4f99-85f7-5ef41bfb1391" absoluteBounds="9.75, 3.75, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/SIZE" />
+      <nestedChildShapes>
+        <elementListCompartment Id="4ffe9ff2-e29c-4f94-922b-26432f13295d" absoluteBounds="9.765, 4.21, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="0e8f00c5-9f66-46ac-9134-458dbd30e862" absoluteBounds="3.75, 1.875, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/QuanLyCuaHangDataContext/SANPHAM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="edae9512-51fb-46c1-8bc0-877ae4b8a904" absoluteBounds="3.765, 2.335, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 2.31814697265625); (3.75 : 2.31814697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/QuanLyCuaHangDataContext/DANHMUC/DANHMUC_SANPHAM" />
+      <nodes>
+        <classShapeMoniker Id="076ba157-71ad-42a8-afb5-719ef1fcd317" />
+        <classShapeMoniker Id="0e8f00c5-9f66-46ac-9134-458dbd30e862" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

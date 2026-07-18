@@ -1,0 +1,383 @@
+﻿@using System.Globalization
+@model List<Shop_Vest.Models.SANPHAM>
+@{
+    ViewBag.Title = "Sản Phẩm";
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+
+<style>
+    /* Product Grid Section */
+    .products-section {
+        padding: 60px 0;
+        background: linear-gradient(to bottom, #0a0a0a 0%, #000000 100%);
+        min-height: 100vh;
+    }
+
+    .section-header {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+
+    .section-header h2 {
+        font-family: 'Playfair Display', serif;
+        color: #d4af37;
+        font-size: 2.5rem;
+        font-weight: 700;
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+        text-transform: uppercase;
+    }
+
+    .section-header p {
+        color: #a0a0a0;
+        font-size: 1.1rem;
+    }
+
+    /* Product Card */
+    .product-card {
+        background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+        border: 1px solid #333;
+        border-radius: 15px;
+        overflow: hidden;
+        transition: all 0.4s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+
+    .product-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 20px 50px rgba(212, 175, 55, 0.4);
+        border-color: #d4af37;
+    }
+
+    /* Product Image */
+    .product-img-wrap {
+        position: relative;
+        overflow: hidden;
+        height: 380px;
+        background: #0f0f0f;
+    }
+
+    .product-img-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+    }
+
+    .product-card:hover .product-img-wrap img {
+        transform: scale(1.15);
+    }
+
+    /* Badge HOT */
+    .badge-hot {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+        color: #fff;
+        padding: 8px 20px;
+        border-radius: 25px;
+        font-weight: 700;
+        font-size: 0.85rem;
+        letter-spacing: 2px;
+        box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        animation: pulse 2s infinite;
+        z-index: 2;
+    }
+
+    @@keyframes pulse {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.05);
+        }
+    }
+
+    /* Product Info */
+    .product-info {
+        padding: 25px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+        background: linear-gradient(to bottom, #1a1a1a, #0f0f0f);
+    }
+
+    .product-info h3 {
+        color: #f0f0f0;
+        font-size: 1.15rem;
+        font-weight: 600;
+        margin-bottom: 15px;
+        min-height: 50px;
+        line-height: 1.4;
+        transition: color 0.3s;
+    }
+
+    .product-card:hover .product-info h3 {
+        color: #d4af37;
+    }
+
+    /* Product Meta */
+    .product-meta {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 15px;
+        padding-bottom: 15px;
+        border-bottom: 1px solid #333;
+    }
+
+    .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        color: #888;
+        font-size: 0.85rem;
+    }
+
+    .meta-item i {
+        color: #d4af37;
+        font-size: 1rem;
+    }
+
+    /* Price */
+    .price {
+        margin-bottom: 20px;
+    }
+
+    .price .current {
+        color: #d4af37;
+        font-size: 1.4rem;
+        font-weight: 700;
+        font-family: 'Playfair Display', serif;
+    }
+
+    /* Buttons */
+    .product-actions {
+        display: flex;
+        gap: 10px;
+        margin-top: auto;
+    }
+
+    .btn-detail {
+        flex: 1;
+        background: transparent;
+        border: 2px solid #d4af37;
+        color: #d4af37;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s;
+        text-align: center;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .btn-detail:hover {
+        background: #d4af37;
+        color: #000;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    }
+
+    .btn-cart {
+        background: linear-gradient(135deg, #d4af37, #c19b2f);
+        border: none;
+        color: #000;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+    }
+
+    .btn-cart:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.5);
+        background: linear-gradient(135deg, #e0c148, #d4af37);
+    }
+
+    /* Empty State */
+    .empty-state {
+        text-align: center;
+        padding: 100px 20px;
+        color: #888;
+    }
+
+    .empty-state i {
+        font-size: 5rem;
+        color: #d4af37;
+        margin-bottom: 20px;
+        opacity: 0.5;
+    }
+
+    .empty-state h3 {
+        color: #f0f0f0;
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+
+    .empty-state p {
+        color: #888;
+        font-size: 1.1rem;
+    }
+
+    /* Responsive */
+    @@media (max-width: 992px) {
+        .product-img-wrap {
+            height: 320px;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+        }
+    }
+
+    @@media (max-width: 768px) {
+        .product-img-wrap {
+            height: 280px;
+        }
+
+        .section-header h2 {
+            font-size: 1.8rem;
+        }
+
+        .product-info h3 {
+            font-size: 1rem;
+            min-height: auto;
+        }
+
+        .price .current {
+            font-size: 1.2rem;
+        }
+
+        .product-actions {
+            flex-direction: column;
+        }
+
+        .btn-detail,
+        .btn-cart {
+            width: 100%;
+        }
+    }
+
+    @@media (max-width: 576px) {
+        .products-section {
+            padding: 40px 0;
+        }
+
+        .col-sm-6 {
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+    }
+</style>
+
+<section class="products-section">
+    <div class="container">
+        @if (ViewBag.TenDanhMuc != null)
+        {
+            <div class="section-header">
+                <h2><i class="bi bi-grid-3x3-gap-fill"></i> @ViewBag.TenDanhMuc</h2>
+                <p>Khám phá bộ sưu tập vest cao cấp</p>
+            </div>
+        }
+        else
+        {
+            <div class="section-header">
+                <h2><i class="bi bi-grid-3x3-gap-fill"></i> Tất Cả Sản Phẩm</h2>
+                <p>Khám phá bộ sưu tập vest cao cấp</p>
+            </div>
+        }
+
+        @if (Model != null && Model.Any())
+        {
+            <div class="row">
+                @foreach (var item in Model)
+                {
+                    <div class="col-lg-3 col-md-4 col-sm-6 col-12 mb-4">
+                        <div class="product-card">
+                            <div class="product-img-wrap">
+                                <img src="@Url.Content("~/Images/" + item.HINHANH)"
+                                     alt="@item.TENSP"
+                                     onerror="this.src='@Url.Content("~/Images/default.jpg")'">
+
+                                @if (item.GIA > 3000000)
+                                {
+                                    <span class="badge-hot">🔥 HOT</span>
+                                }
+                            </div>
+
+                            <div class="product-info">
+                                <h3>@item.TENSP</h3>
+
+                                @if (!string.IsNullOrEmpty(item.XUATXU) || !string.IsNullOrEmpty(item.CHATLIEU))
+                                {
+                                    <div class="product-meta">
+                                        @if (!string.IsNullOrEmpty(item.XUATXU))
+                                        {
+                                            <div class="meta-item">
+                                                <i class="bi bi-geo-alt-fill"></i>
+                                                <span>@item.XUATXU</span>
+                                            </div>
+                                        }
+                                        @if (!string.IsNullOrEmpty(item.CHATLIEU))
+                                        {
+                                            <div class="meta-item">
+                                                <i class="bi bi-stars"></i>
+                                                <span>@item.CHATLIEU</span>
+                                            </div>
+                                        }
+                                    </div>
+                                }
+
+                                <div class="price">
+                                    <span class="current">
+                                        @item.GIA.Value.ToString("N0", new CultureInfo("vi-VN")) ₫
+                                    </span>
+                                </div>
+
+                                <div class="product-actions">
+                                    <a href="@Url.Action("ChiTietSanPham", "SanPham", new { masp = item.MASP })"
+                                       class="btn-detail">
+                                        <i class="bi bi-info-circle-fill"></i> Chi Tiết
+                                    </a>
+                                    <a href="@Url.Action("AddToCart", "giohang", new { id = item.MASP, url = Request.Url.AbsoluteUri })"
+                                       class="btn-cart">
+                                        <i class="bi bi-cart-plus"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="empty-state">
+                <i class="bi bi-inbox"></i>
+                <h3>Không tìm thấy sản phẩm</h3>
+                <p>Vui lòng thử lại với từ khóa khác hoặc xem tất cả sản phẩm</p>
+                <a href="@Url.Action("SanPham", "SanPham")" class="btn-detail" style="margin-top: 20px; display: inline-flex;">
+                    <i class="bi bi-arrow-left"></i> Quay Lại Trang Sản Phẩm
+                </a>
+            </div>
+        }
+    </div>
+</section>

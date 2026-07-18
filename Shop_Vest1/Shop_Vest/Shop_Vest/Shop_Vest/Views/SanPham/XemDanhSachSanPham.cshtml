@@ -1,0 +1,558 @@
+﻿@{
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+@model List<Shop_Vest.Models.SANPHAM>
+@using System.Globalization
+
+<style>
+    .product-table-container {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        margin: 20px 0;
+    }
+
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid #eee;
+    }
+
+        .page-header h2 {
+            margin: 0;
+            color: #333;
+        }
+
+    .btn-add {
+        padding: 10px 20px;
+        background: #28a745;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: all 0.3s;
+    }
+
+        .btn-add:hover {
+            background: #218838;
+            transform: translateY(-2px);
+            color: white;
+        }
+
+    .table-responsive {
+        overflow-x: auto;
+    }
+
+    .product-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+    }
+
+        .product-table thead {
+            background: #f8f9fa;
+        }
+
+        .product-table th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+            border-bottom: 2px solid #dee2e6;
+        }
+
+        .product-table td {
+            padding: 15px;
+            border-bottom: 1px solid #dee2e6;
+            color: #666;
+            vertical-align: middle;
+        }
+
+        .product-table tbody tr:hover {
+            background: #f8f9fa;
+        }
+
+    .product-image {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    .action-buttons {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .btn-action {
+        padding: 8px 16px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 600;
+        transition: all 0.3s;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        border: none;
+        cursor: pointer;
+    }
+
+    .btn-edit {
+        background: #007bff;
+        color: white;
+    }
+
+        .btn-edit:hover {
+            background: #0056b3;
+            color: white;
+        }
+
+    .btn-delete {
+        background: #dc3545;
+        color: white;
+    }
+
+        .btn-delete:hover {
+            background: #c82333;
+            color: white;
+        }
+
+    .btn-save {
+        background: #28a745;
+        color: white;
+    }
+
+        .btn-save:hover {
+            background: #218838;
+        }
+
+    .btn-cancel {
+        background: #6c757d;
+        color: white;
+    }
+
+        .btn-cancel:hover {
+            background: #545b62;
+        }
+
+    .product-info {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .product-price {
+        font-weight: bold;
+        color: #28a745;
+        font-size: 16px;
+    }
+
+    .stats-footer {
+        margin-top: 20px;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .stats-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .stats-label {
+        color: #666;
+        font-size: 14px;
+    }
+
+    .stats-value {
+        font-size: 24px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .category-badge {
+        padding: 4px 12px;
+        background: #e7f3ff;
+        color: #0066cc;
+        border-radius: 12px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    /* Edit Mode Styles */
+    .edit-mode {
+        background: #fff3cd !important;
+    }
+
+    .edit-input {
+        width: 100%;
+        padding: 8px;
+        border: 2px solid #007bff;
+        border-radius: 4px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+        .edit-input:focus {
+            outline: none;
+            border-color: #0056b3;
+            box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+        }
+
+    .edit-textarea {
+        width: 100%;
+        min-height: 60px;
+        padding: 8px;
+        border: 2px solid #007bff;
+        border-radius: 4px;
+        font-size: 14px;
+        resize: vertical;
+        font-family: inherit;
+        box-sizing: border-box;
+    }
+
+    .file-input-wrapper {
+        position: relative;
+    }
+
+        .file-input-wrapper input[type="file"] {
+            position: absolute;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .file-input-wrapper .file-label {
+            display: block;
+            padding: 6px 12px;
+            background: #f8f9fa;
+            border: 2px dashed #007bff;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+            .file-input-wrapper .file-label:hover {
+                background: #e9ecef;
+            }
+
+    .image-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .mota-cell {
+        max-width: 250px;
+    }
+
+    .mota-display {
+        max-height: 60px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+    }
+</style>
+
+<div class="product-table-container">
+    <div class="page-header">
+        <h2>
+            <i class="fas fa-box"></i> Danh Sách Sản Phẩm
+        </h2>
+        <a href="/SanPham/CreateNew" class="btn-add">
+            <i class="fas fa-plus"></i> Thêm Sản Phẩm Mới
+        </a>
+    </div>
+
+    <div class="table-responsive">
+        <table class="product-table">
+            <thead>
+                <tr>
+                    <th>Mã SP</th>
+                    <th>Tên Sản Phẩm</th>
+                    <th>Ảnh Sản Phẩm</th>
+                    <th>Danh Mục</th>
+                    <th>Xuất Xứ</th>
+                    <th>Chất Liệu</th>
+                    <th>Giá Bán</th>
+                    <th>Mô Tả</th>
+                    <th>Thao Tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <tr id="row_@item.MASP">
+                            <td><strong>#@item.MASP</strong></td>
+                            <td>
+                                <div class="product-info">@item.TENSP</div>
+                            </td>
+                            <td>
+                                <div class="image-container">
+                                    <img src="/Images/@item.HINHANH"
+                                         alt="@item.TENSP"
+                                         class="product-image"
+                                         id="img_@item.MASP"
+                                         onerror="this.src='/Images/no-image.jpg'" />
+                                    <div class="file-input-wrapper" id="file_wrapper_@item.MASP" style="display:none;">
+                                        <input type="file"
+                                               id="file_@item.MASP"
+                                               accept="image/*"
+                                               onchange="previewImage(@item.MASP, this)" />
+                                        <label class="file-label" for="file_@item.MASP">
+                                            <i class="fas fa-upload"></i> Chọn ảnh
+                                        </label>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>
+                                <span class="category-badge">@item.MADM</span>
+                            </td>
+                            <td>@(item.XUATXU ?? "N/A")</td>
+                            <td>@(item.CHATLIEU ?? "N/A")</td>
+                            <td>
+                                <div id="price_display_@item.MASP" class="product-price">
+                                    @item.GIA.Value.ToString("N0", new CultureInfo("vi-VN")) đ
+                                </div>
+                                <input type="number"
+                                       id="price_input_@item.MASP"
+                                       class="edit-input"
+                                       value="@item.GIA"
+                                       min="0"
+                                       step="1000"
+                                       style="display:none;" />
+                            </td>
+                            <td class="mota-cell">
+                                <div id="mota_display_@item.MASP" class="mota-display">
+                                    @(item.MOTA ?? "Chưa có mô tả")
+                                </div>
+                                <textarea id="mota_input_@item.MASP"
+                                          class="edit-textarea"
+                                          style="display:none;">@item.MOTA</textarea>
+                            </td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button type="button"
+                                            class="btn-action btn-edit"
+                                            id="btn_edit_@item.MASP"
+                                            onclick="enableEdit(@item.MASP)">
+                                        <i class="fas fa-edit"></i> Sửa
+                                    </button>
+                                    <button type="button"
+                                            class="btn-action btn-save"
+                                            id="btn_save_@item.MASP"
+                                            style="display:none;"
+                                            onclick="saveChanges(@item.MASP, '@item.HINHANH')">
+                                        <i class="fas fa-save"></i> Lưu
+                                    </button>
+                                    <button type="button"
+                                            class="btn-action btn-cancel"
+                                            id="btn_cancel_@item.MASP"
+                                            style="display:none;"
+                                            onclick="cancelEdit(@item.MASP, '@item.GIA', '@item.MOTA', '@item.HINHANH')">
+                                        <i class="fas fa-times"></i> Hủy
+                                    </button>
+                                    <a href="/SanPham/XoaSanPham/@item.MASP"
+                                       class="btn-action btn-delete"
+                                       onclick="return confirm('Bạn có chắc muốn xóa sản phẩm này?\n\nHành động này không thể hoàn tác!')">
+                                        <i class="fas fa-trash"></i> Xóa
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="9" style="text-align: center; padding: 40px; color: #999;">
+                            <i class="fas fa-inbox" style="font-size: 48px; display: block; margin-bottom: 10px;"></i>
+                            <p>Chưa có sản phẩm nào trong hệ thống</p>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="stats-footer">
+        <div class="stats-item">
+            <i class="fas fa-box-open" style="font-size: 32px; color: #007bff;"></i>
+            <div>
+                <div class="stats-label">Tổng Số Sản Phẩm</div>
+                <div class="stats-value">@ViewBag.soluong</div>
+            </div>
+        </div>
+
+        @if (Model != null && Model.Any())
+        {
+            <div class="stats-item">
+                <i class="fas fa-dollar-sign" style="font-size: 32px; color: #28a745;"></i>
+                <div>
+                    <div class="stats-label">Giá Trị Trung Bình</div>
+                    <div class="stats-value">
+                        @Model.Average(x => x.GIA ?? 0).ToString("N0", new CultureInfo("vi-VN")) đ
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-item">
+                <i class="fas fa-chart-line" style="font-size: 32px; color: #ffc107;"></i>
+                <div>
+                    <div class="stats-label">Tổng Giá Trị Kho</div>
+                    <div class="stats-value">
+                        @Model.Sum(x => x.GIA ?? 0).ToString("N0", new CultureInfo("vi-VN")) đ
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <script>
+        // Biến lưu file đã chọn
+        var selectedFiles = {};
+
+        // Bật chế độ chỉnh sửa
+        function enableEdit(masp) {
+            // Ẩn nút Sửa, hiện nút Lưu & Hủy
+            document.getElementById('btn_edit_' + masp).style.display = 'none';
+            document.getElementById('btn_save_' + masp).style.display = 'inline-flex';
+            document.getElementById('btn_cancel_' + masp).style.display = 'inline-flex';
+
+            // Đổi màu nền row
+            document.getElementById('row_' + masp).classList.add('edit-mode');
+
+            // Hiện input giá, ẩn display
+            document.getElementById('price_display_' + masp).style.display = 'none';
+            document.getElementById('price_input_' + masp).style.display = 'block';
+
+            // Hiện textarea mô tả, ẩn display
+            document.getElementById('mota_display_' + masp).style.display = 'none';
+            document.getElementById('mota_input_' + masp).style.display = 'block';
+
+            // Hiện file input
+            document.getElementById('file_wrapper_' + masp).style.display = 'block';
+        }
+
+        // Preview ảnh khi chọn file
+        function previewImage(masp, input) {
+            if (input.files && input.files[0]) {
+                var reader = new FileReader();
+                reader.onload = function (e) {
+                    document.getElementById('img_' + masp).src = e.target.result;
+                }
+                reader.readAsDataURL(input.files[0]);
+
+                // Lưu file vào biến
+                selectedFiles[masp] = input.files[0];
+            }
+        }
+
+        // Hủy chỉnh sửa
+        function cancelEdit(masp, oldPrice, oldMota, oldImage) {
+            // Hiện nút Sửa, ẩn nút Lưu & Hủy
+            document.getElementById('btn_edit_' + masp).style.display = 'inline-flex';
+            document.getElementById('btn_save_' + masp).style.display = 'none';
+            document.getElementById('btn_cancel_' + masp).style.display = 'none';
+
+            // Bỏ màu nền row
+            document.getElementById('row_' + masp).classList.remove('edit-mode');
+
+            // Hiện display, ẩn input
+            document.getElementById('price_display_' + masp).style.display = 'block';
+            document.getElementById('price_input_' + masp).style.display = 'none';
+
+            document.getElementById('mota_display_' + masp).style.display = 'block';
+            document.getElementById('mota_input_' + masp).style.display = 'none';
+
+            // Ẩn file input
+            document.getElementById('file_wrapper_' + masp).style.display = 'none';
+
+            // Reset giá trị về ban đầu
+            document.getElementById('price_input_' + masp).value = oldPrice;
+            document.getElementById('mota_input_' + masp).value = oldMota;
+            document.getElementById('img_' + masp).src = '/Images/' + oldImage;
+
+            // Xóa file đã chọn
+            delete selectedFiles[masp];
+            document.getElementById('file_' + masp).value = '';
+        }
+
+        // Lưu thay đổi
+        // File: XemDanhSachSanPham.cshtml
+
+        // ... (các hàm enableEdit, previewImage, cancelEdit không cần sửa) ...
+
+        // Lưu thay đổi
+        function saveChanges(masp, oldImage) {
+            var newPrice = document.getElementById('price_input_' + masp).value;
+            var newMota = document.getElementById('mota_input_' + masp).value;
+            var fileInput = document.getElementById('file_' + masp);
+
+            // Validate
+            if (!newPrice || newPrice < 1000) { // Kiểm tra giá tối thiểu 1000 (giả định)
+                alert('Vui lòng nhập giá hợp lệ (tối thiểu 1,000)!');
+                return;
+            }
+
+            if (!confirm('Bạn có chắc muốn lưu các thay đổi này?')) {
+                return;
+            }
+
+            // Tạo FormData
+            var formData = new FormData();
+            formData.append('MASP', masp);
+            // **Chú ý:** Gửi giá trị thô, Controller sẽ tự chuyển sang decimal
+            formData.append('GIA', newPrice);
+            formData.append('MOTA', newMota);
+
+            // Thêm file nếu có chọn
+            if (fileInput.files.length > 0) {
+                formData.append('fileupload', fileInput.files[0]);
+            }
+
+            // Gửi AJAX request
+            fetch('/SanPham/SuaSanPham', {
+                method: 'POST',
+                // CHÚ Ý: Không cần thiết lập Content-Type khi dùng FormData
+                body: formData
+            })
+                .then(response => response.json()) // Chuyển Response sang JSON
+                .then(data => {
+                    if (data.success) {
+                        alert(data.message);
+                        location.reload(); // Tải lại trang sau khi thành công để cập nhật dữ liệu
+                    } else {
+                        // Hiển thị lỗi trả về từ server (ví dụ: "Mã sản phẩm không hợp lệ" hoặc lỗi TryParse)
+                        alert('Cập nhật thất bại: ' + data.message);
+                    }
+                })
+                .catch(error => {
+                    console.error('Lỗi kết nối hoặc xử lý JSON:', error);
+                    alert('Có lỗi xảy ra: Không thể kết nối đến server hoặc lỗi xử lý dữ liệu.');
+                });
+        }
+    </script>
+}

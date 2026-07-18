@@ -1,0 +1,50 @@
+﻿@{
+    Layout = "~/Views/_LayoutChung.cshtml";
+    
+<link href="~/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+}
+<div class="container">
+    <div class="auth-card">
+        <h2 class="auth-title">ĐĂNG NHẬP</h2>
+
+        @if (!string.IsNullOrEmpty(ViewBag.ThongBao))
+        {
+            <div class="alert-message alert-error">
+                @ViewBag.ThongBao
+            </div>
+        }
+
+        @using (Html.BeginForm("DangNhap", "DangNhap", FormMethod.Post, new { @class = "auth-form" }))
+        {
+            @Html.AntiForgeryToken()
+
+            <div class="form-group">
+                <label for="email">EMAIL</label>
+                <input type="email"
+                       name="email"
+                       id="email"
+                       class="form-control"
+                       placeholder="Nhập địa chỉ email"
+                       required />
+            </div>
+
+            <div class="form-group">
+                <label for="matkhau">MẬT KHẨU</label>
+                <input type="password"
+                       name="matkhau"
+                       id="matkhau"
+                       class="form-control"
+                       placeholder="Nhập mật khẩu"
+                       required />
+            </div>
+
+            <button type="submit" class="btn-auth">ĐĂNG NHẬP</button>
+
+            <div class="auth-link">
+                Chưa có tài khoản?
+                <a href="@Url.Action("DangKy", "DangNhap")">Đăng ký ngay</a>
+            </div>
+        }
+    </div>
+</div>
+

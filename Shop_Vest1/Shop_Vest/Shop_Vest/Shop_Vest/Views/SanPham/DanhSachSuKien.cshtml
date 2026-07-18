@@ -1,0 +1,19 @@
+﻿@model Shop_Vest.Models.SUKIEN
+@{
+    Layout = "~/Views/_LayoutChung.cshtml";
+}
+@{
+
+    <link href="~/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+   <link href="~/content/content.css" rel="stylesheet" />
+}
+<div class="container">
+    <div class="product-card">
+        <img src ="/Images/@Model.HINHANH" style="width:100%" class="product-img-wrap">
+        <div class="product-info">
+            <b>@Model.MOTA</b><br />
+
+            <a href="@Url.Action("SanPham", "SanPham")" class="btn bg-warning mt-3" style="color:black;font-weight:bold">Xem Sản Phẩm</a>
+        </div>
+    </div>
+</div>

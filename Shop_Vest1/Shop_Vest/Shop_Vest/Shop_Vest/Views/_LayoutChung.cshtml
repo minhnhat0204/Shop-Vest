@@ -1,0 +1,574 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewBag.Title - Kingsman</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/content/content.css" rel="stylesheet" />
+
+    <style>
+        /* === KINGSMAN LUXURY STYLES === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000000;
+            color: #f0f0f0;
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .gold-text {
+            color: #d4af37 !important;
+        }
+
+        /* === TOP BAR === */
+        .top-bar {
+            background-color: #0a0a0a;
+            padding: 10px 0;
+            border-bottom: 1px solid #222;
+            font-size: 0.85rem;
+        }
+
+            .top-bar a {
+                color: #a0a0a0;
+                text-decoration: none;
+                transition: color 0.3s;
+                margin: 0 15px;
+            }
+
+                .top-bar a:hover {
+                    color: #d4af37;
+                }
+
+            .top-bar span {
+                color: #a0a0a0;
+            }
+
+        /* === NAVBAR === */
+        .navbar {
+            background: linear-gradient(180deg, #1a1a1a 0%, #0f0f0f 100%);
+            border-bottom: 2px solid #d4af37;
+            padding: 20px 0;
+            box-shadow: 0 2px 15px rgba(212, 175, 55, 0.15);
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #d4af37 !important;
+            letter-spacing: 3px;
+            font-weight: 700;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+        }
+
+            .navbar-brand:hover {
+                color: #f0c864 !important;
+                text-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+            }
+
+            .navbar-brand i {
+                margin-right: 8px;
+                font-size: 1.8rem;
+            }
+
+        /* === NAVIGATION LINKS === */
+        .navbar-nav {
+            gap: 5px;
+        }
+
+        .nav-link-main {
+            color: #f0f0f0 !important;
+            transition: all 0.3s;
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 10px 20px !important;
+            position: relative;
+            white-space: nowrap;
+            border-radius: 4px;
+        }
+
+            .nav-link-main i {
+                margin-right: 6px;
+                font-size: 1rem;
+            }
+
+            .nav-link-main::after {
+                content: '';
+                position: absolute;
+                bottom: 5px;
+                left: 20px;
+                width: 0;
+                height: 2px;
+                background-color: #d4af37;
+                transition: width 0.3s;
+            }
+
+            .nav-link-main:hover {
+                color: #d4af37 !important;
+                background-color: rgba(212, 175, 55, 0.1);
+            }
+
+                .nav-link-main:hover::after {
+                    width: calc(100% - 40px);
+                }
+
+        /* === DROPDOWN === */
+        .dropdown-hover:hover .dropdown-menu {
+            display: block;
+            margin-top: 0;
+        }
+
+        .dropdown-menu {
+            background-color: #1a1a1a;
+            border: 1px solid #d4af37;
+            border-radius: 4px;
+            padding: 0.5rem 0;
+            margin-top: 5px;
+        }
+
+        .dropdown-item {
+            color: #c0c0c0;
+            padding: 10px 20px;
+            transition: all 0.3s ease;
+        }
+
+            .dropdown-item i {
+                margin-right: 8px;
+                width: 20px;
+            }
+
+            .dropdown-item:hover {
+                background-color: #d4af37;
+                color: #000;
+            }
+
+        /* === BUTTONS === */
+        .btn-action-gold {
+            color: #d4af37 !important;
+            border: 2px solid #d4af37 !important;
+            background-color: transparent;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            padding: 10px 24px;
+            transition: all 0.3s;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+            .btn-action-gold:hover {
+                background-color: #d4af37 !important;
+                color: #000000 !important;
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+            }
+
+            .btn-action-gold i {
+                font-size: 1.1rem;
+            }
+
+        /* === USER INFO === */
+        .user-info {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #c0c0c0;
+            font-size: 0.95rem;
+            padding: 8px 16px;
+            background-color: rgba(42, 42, 42, 0.5);
+            border-radius: 25px;
+            border: 1px solid #333;
+        }
+
+            .user-info span {
+                white-space: nowrap;
+            }
+
+            .user-info strong {
+                color: #d4af37;
+            }
+
+        /* === CART BADGE === */
+        .cart-badge {
+            position: relative;
+        }
+
+            .cart-badge .badge {
+                position: absolute;
+                top: -5px;
+                right: -5px;
+                background-color: #d4af37;
+                color: #000;
+                font-size: 0.7rem;
+                font-weight: 700;
+                padding: 3px 7px;
+                border-radius: 50%;
+                border: 2px solid #1a1a1a;
+            }
+
+        /* === ACTION BUTTONS CONTAINER === */
+        .navbar-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-left: auto;
+        }
+
+        /* === SIDEBAR === */
+        aside {
+            padding-right: 20px;
+        }
+
+        .sidebar {
+            background: linear-gradient(to bottom, #0f0f0f, #1a1a1a);
+            border: 1px solid #333;
+            border-radius: 5px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+        }
+
+        .side-heading {
+            background: linear-gradient(135deg, #d4af37, #c19b2f) !important;
+            color: #000 !important;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700 !important;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .list-group-item {
+            background-color: transparent;
+            border: none;
+            border-bottom: 1px solid #222;
+            color: #f0f0f0;
+            padding: 12px 20px;
+            transition: all 0.3s;
+        }
+
+            .list-group-item:last-child {
+                border-bottom: none;
+            }
+
+            .list-group-item:hover {
+                background-color: rgba(212, 175, 55, 0.1);
+                color: #d4af37;
+                padding-left: 25px;
+            }
+
+        /* === MAIN CONTENT === */
+        .main-content {
+            flex: 1;
+            padding: 30px 0;
+        }
+
+        /* === FOOTER === */
+        footer {
+            background-color: #0a0a0a;
+            border-top: 2px solid #d4af37;
+            margin-top: auto;
+            padding-top: 50px;
+            padding-bottom: 30px;
+        }
+
+            footer h5 {
+                font-family: 'Playfair Display', serif;
+                letter-spacing: 2px;
+                margin-bottom: 20px;
+            }
+
+            footer a {
+                color: #a0a0a0;
+                text-decoration: none;
+                transition: color 0.3s;
+                display: block;
+                margin-bottom: 8px;
+            }
+
+                footer a:hover {
+                    color: #d4af37;
+                    padding-left: 5px;
+                }
+
+            footer p {
+                color: #a0a0a0;
+                line-height: 1.8;
+            }
+
+            footer hr {
+                border-color: #333 !important;
+                margin: 30px 0;
+            }
+
+        /* === SCROLLBAR === */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #d4af37;
+            border-radius: 5px;
+        }
+
+            ::-webkit-scrollbar-thumb:hover {
+                background: #c19b2f;
+            }
+
+        /* === FIX CAROUSEL Z-INDEX === */
+        .carousel-control-prev, .carousel-control-next {
+            z-index: 100;
+        }
+
+        .carousel-indicators {
+            z-index: 100;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <span><i class="bi bi-clock"></i> Thời gian làm việc: Hàng ngày từ 9h - 21h</span>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="tel:0901234567"><i class="bi bi-telephone"></i> 0901 234 567</a>
+                    <a href="mailto:vip@kingsman.vn"><i class="bi bi-envelope"></i> vip@kingsman.vn</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="@Url.Action("SanPham","SanPham")">
+                <i class="bi bi-gem"></i> KINGSMAN
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="@Url.Action("TrangChu","SanPham")" class="nav-link nav-link-main">
+                            <i class="bi bi-house-door"></i> Trang chủ
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="@Url.Action("TimKiemNangCao","SanPham")" class="nav-link nav-link-main">
+                            <i class="bi bi-search"></i> Tìm kiếm
+                        </a>
+                    </li>
+                    @if (Session["Ten"] != null && Session["Ten"].ToString().ToLower() == "admin")
+                    {
+                        <li class="nav-item dropdown dropdown-hover">
+                            <a class="nav-link nav-link-main dropdown-toggle" href="#" id="dropdownProducts">
+                                <i class="bi bi-box-seam"></i> Quản Lý Sản Phẩm
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("CreateNew", "SanPham")">
+                                        <i class="bi bi-plus-circle"></i> Thêm Sản Phẩm
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("XemDanhSachSanPham", "SanPham")">
+                                        <i class="bi bi-list-ul"></i> Danh sách Sản Phẩm
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown dropdown-hover">
+                            <a class="nav-link nav-link-main dropdown-toggle" href="#" id="dropdownUsers">
+                                <i class="bi bi-people"></i> Quản Lý Người Dùng
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("DanhSachNguoiDung", "DangNhap")">
+                                        <i class="bi bi-person-lines-fill"></i> Danh Sách Tài Khoản
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown dropdown-hover">
+                            <a class="nav-link nav-link-main dropdown-toggle" href="#" id="dropdownStats">
+                                <i class="bi bi-graph-up-arrow"></i> Thống kê
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("ThongKe", "ThongKe")">
+                                        <i class="bi bi-bar-chart"></i> Thống kê doanh thu
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("ThongKeDonHang", "QuanTri")">
+                                        <i class="bi bi-receipt-cutoff"></i> Thống kê đơn hàng
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    }
+                </ul>
+
+                <div class="navbar-actions">
+                    @if (Session["Ten"] != null )
+                    {
+                        <div class="user-info">
+                            <i class="bi bi-person-circle"></i>
+                            <span>Xin chào, <strong>@Session["Ten"].ToString()</strong></span>
+                        </div>
+                        <a href="@Url.Action("DangXuat", "DangNhap")" class="btn btn-action-gold">
+                            <i class="bi bi-box-arrow-right"></i> Đăng xuất
+                        </a>
+                    }
+                    else
+                    {
+                        <a href="@Url.Action("DangNhap", "DangNhap")" class="btn btn-action-gold">
+                            <i class="bi bi-person"></i> Đăng nhập
+                        </a>
+                    }
+                    <form method="post" action="TimKiemForm" class="d-flex mt-3">
+                        <input type="text" name="ma" id="ma" placeholder="Tìm kiếm..." class="form-control" style="border-radius: 0;width:300px" />
+                        <input type="submit" class="btn btn-outline-warning" style="border-radius: 0; margin-left: -60px; margin-top:0px;width:60px;height:44px;text-transform:none;color:black" value="🔍" />
+                    </form>
+                    @if (Session["User"] != null && Session["Ten"].ToString().ToLower() != "admin")
+                    {
+                        <a href="@Url.Action("Viewdanhsachgiohang", "giohang")" class="btn btn-action-gold cart-badge">
+                            <i class="bi bi-cart3"></i> Giỏ hàng
+                            <span class="badge">0</span>
+                        </a>
+                    }
+                    </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid body-content main-content">
+        <div class="row">
+            <aside class="col-md-3 col-lg-2">
+                <div class="sidebar">
+                    <div class="list-group" style="border-radius:0;">
+                        <div class="list-group-item side-heading fw-bold p-3 text-center">
+                            <i class="bi bi-list-ul"></i> DANH MỤC
+                        </div>
+                        <div style="padding: 10px;">
+                            @Html.Action("DanhMuc", "SanPham")
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sidebar">
+                    <div class="list-group" style="border-radius:0;">
+                        <div class="list-group-item side-heading fw-bold p-3 text-center">
+                            <i class="bi bi-calendar-event"></i> SỰ KIỆN
+                        </div>
+                        <div style="padding: 10px;">
+                            @Html.Action("SuKien", "SanPham")
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="col-md-9 col-lg-10">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold gold-text">
+                        <i class="bi bi-gem"></i> KINGSMAN
+                    </h5>
+                    <p>
+                        Đẳng cấp quý ông. Mang đến những bộ vest sang trọng, lịch lãm và hoàn hảo cho mọi sự kiện.
+                    </p>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold gold-text">LIÊN KẾT</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Trang chủ</a></li>
+                        <li><a href="#">Bộ sưu tập</a></li>
+                        <li><a href="#">Giỏ hàng</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <h5 class="fw-bold gold-text">LIÊN HỆ</h5>
+                    <p><i class="bi bi-geo-alt-fill gold-text"></i> 123 Đồng Khởi, Quận 1, TP.HCM</p>
+                    <p><i class="bi bi-telephone-fill gold-text"></i> 0901 234 567</p>
+                    <p><i class="bi bi-envelope-fill gold-text"></i> vip@kingsman.vn</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <small>&copy; 2025 Kingsman Bespoke. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/Scripts/jquery-3.6.0.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Active menu highlight
+        const currentPath = window.location.pathname;
+        document.querySelectorAll('.nav-link-main').forEach(link => {
+            if (link.getAttribute('href') === currentPath) {
+                link.style.color = '#d4af37';
+                link.style.backgroundColor = 'rgba(212, 175, 55, 0.1)';
+            }
+        });
+
+        // Initialize Carousel (Chạy an toàn sau khi thư viện đã load)
+        document.addEventListener('DOMContentLoaded', function () {
+            var carouselElement = document.querySelector('#eventCarousel');
+            if (carouselElement) {
+                // Kiểm tra Bootstrap đã sẵn sàng chưa
+                if (typeof bootstrap !== 'undefined' && bootstrap.Carousel) {
+                    var carousel = new bootstrap.Carousel(carouselElement, {
+                        interval: 4000,
+                        ride: 'carousel',
+                        wrap: true,
+                        touch: true
+                    });
+
+                    // Lệnh ép chạy
+                    carousel.cycle();
+                    console.log('✅ Carousel initialized successfully!');
+                } else {
+                    console.error('❌ Bootstrap Carousel not found!');
+                }
+            }
+        });
+    </script>
+    @RenderSection("scripts", required: false)
+</body>
+</html>

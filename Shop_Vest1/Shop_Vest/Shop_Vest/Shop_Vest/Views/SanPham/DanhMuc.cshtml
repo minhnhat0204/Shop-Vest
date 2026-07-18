@@ -1,0 +1,16 @@
+﻿
+@model List<Shop_Vest.Models.DANHMUC>
+@{
+
+    <link href="~/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+<link href="~/content/content.css" rel="stylesheet" />
+}
+    <ul class="list-group">
+        @foreach (var item in Model)
+{
+    <li class="list-group-item w-100" style="background-color: #0f0f0f">
+        <a href="@Url.Action("SanPhamDanhMuc", "SanPham", new { madm = @item.MADM})" style="color: var(--off-white) !important">@item.TENDANHMUC</a>
+    </li>
+            
+}
+    </ul>

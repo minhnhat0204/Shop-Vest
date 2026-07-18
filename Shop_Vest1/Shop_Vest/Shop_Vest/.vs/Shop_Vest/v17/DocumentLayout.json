@@ -1,0 +1,498 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|c:\\learning code\\visual 2013\\l\u1EADp tr\u00ECnh web\\shop_vest1\\shop_vest\\shop_vest\\shop_vest\\views\\sanpham\\createnew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\sanpham\\createnew.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\models\\danhsachgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\models\\danhsachgiohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\thongke\\thongke.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\thongke\\thongke.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|c:\\learning code\\visual 2013\\l\u1EADp tr\u00ECnh web\\shop_vest1\\shop_vest\\shop_vest\\shop_vest\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\controllers\\thongkecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\models\\thongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\models\\thongkedoanhthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\sanpham\\timkiemnangcao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\sanpham\\timkiemnangcao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|c:\\learning code\\visual 2013\\l\u1EADp tr\u00ECnh web\\shop_vest1\\shop_vest\\shop_vest\\shop_vest\\views\\quantri\\thongkedonhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\quantri\\thongkedonhang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\controllers\\quantricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\controllers\\quantricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|c:\\learning code\\visual 2013\\l\u1EADp tr\u00ECnh web\\shop_vest1\\shop_vest\\shop_vest\\shop_vest\\models\\donhangviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\models\\donhangviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\_layoutchung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\_layoutchung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\giohang\\paymentconfirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\giohang\\paymentconfirm.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\giohang\\viewdanhsachgiohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\giohang\\viewdanhsachgiohang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\giohang\\dathangthanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\giohang\\dathangthanhcong.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|c:\\learning code\\visual 2013\\l\u1EADp tr\u00ECnh web\\shop_vest1\\shop_vest\\shop_vest\\shop_vest\\views\\sanpham\\trangchu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\sanpham\\trangchu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\controllers\\giohangcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\models\\giohang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\dangnhap\\suathongtin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\dangnhap\\suathongtin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\sanpham\\sanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\sanpham\\sanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\dangnhap\\themtaikhoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\dangnhap\\themtaikhoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\controllers\\sanphamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\dangnhap\\danhsachnguoidung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\dangnhap\\danhsachnguoidung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\controllers\\dangnhapcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\sanpham\\chitietsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\sanpham\\chitietsanpham.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\models\\quanlycuahang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\models\\quanlycuahang.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\sanpham\\danhsachsukien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\sanpham\\danhsachsukien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\shop_vest\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{250E896A-3621-4416-8ADC-D6F6F05DFC73}|Shop_Vest\\Shop_Vest.csproj|solutionrelative:shop_vest\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\2001230724_HuynhMinhQuan\\LTWeb\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDoanhThu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\2001230724_HuynhMinhQuan\\LTWeb\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TimKiemNangCao.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\TimKiemNangCao.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\SanPham\\TimKiemNangCao.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\TimKiemNangCao.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\SanPham\\TimKiemNangCao.cshtml",
+              "ViewState": "AgIAAO8AAAAAAAAAAAAmwO8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:33:05.462Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateNew.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\CreateNew.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\SanPham\\CreateNew.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\CreateNew.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\SanPham\\CreateNew.cshtml",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAYwOcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T22:44:48.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ThongKeController.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\ThongKeController.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Controllers\\ThongKeController.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\ThongKeController.cs",
+              "RelativeToolTip": "Shop_Vest\\Controllers\\ThongKeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T22:14:01.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ThongKeDoanhThu.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\ThongKeDoanhThu.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Models\\ThongKeDoanhThu.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\ThongKeDoanhThu.cs",
+              "RelativeToolTip": "Shop_Vest\\Models\\ThongKeDoanhThu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:01:12.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuanTriController.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\QuanTriController.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Controllers\\QuanTriController.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\QuanTriController.cs",
+              "RelativeToolTip": "Shop_Vest\\Controllers\\QuanTriController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAgwFgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:27:00.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonHangViewModel.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\DonHangViewModel.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Models\\DonHangViewModel.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\DonHangViewModel.cs",
+              "RelativeToolTip": "Shop_Vest\\Models\\DonHangViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T22:20:50.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "danhsachgiohang.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\danhsachgiohang.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Models\\danhsachgiohang.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\danhsachgiohang.cs",
+              "RelativeToolTip": "Shop_Vest\\Models\\danhsachgiohang.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAUwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:58:14.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThongKe.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\ThongKe\\ThongKe.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\ThongKe\\ThongKe.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\ThongKe\\ThongKe.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\ThongKe\\ThongKe.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwJ0AAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T12:21:13.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ThongKeDonHang.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml",
+              "ViewState": "AgIAANoAAAAAAAAAAAAIwJ0AAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T12:42:38.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_LayoutChung.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\_LayoutChung.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\_LayoutChung.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\_LayoutChung.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\_LayoutChung.cshtml",
+              "ViewState": "AgIAAJMBAAAAAAAAAAAmwK4BAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T15:18:17.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentConfirm.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\giohang\\PaymentConfirm.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\giohang\\PaymentConfirm.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\giohang\\PaymentConfirm.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\giohang\\PaymentConfirm.cshtml",
+              "ViewState": "AgIAAMAEAAAAAAAAAABgPbgDAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T04:06:49.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Viewdanhsachgiohang.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\giohang\\Viewdanhsachgiohang.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\giohang\\Viewdanhsachgiohang.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\giohang\\Viewdanhsachgiohang.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\giohang\\Viewdanhsachgiohang.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAcwEwAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T04:06:48.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DatHangThanhCong.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\giohang\\DatHangThanhCong.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\giohang\\DatHangThanhCong.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\giohang\\DatHangThanhCong.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\giohang\\DatHangThanhCong.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAQwHwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:18:46.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TrangChu.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\TrangChu.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\SanPham\\TrangChu.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\TrangChu.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\SanPham\\TrangChu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAM8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T15:13:56.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "giohangController.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\giohangController.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Controllers\\giohangController.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\giohangController.cs",
+              "RelativeToolTip": "Shop_Vest\\Controllers\\giohangController.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAADwvzkBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T04:15:19.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "giohang.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\giohang.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Models\\giohang.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\giohang.cs",
+              "RelativeToolTip": "Shop_Vest\\Models\\giohang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T08:29:46.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SuaThongTin.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\DangNhap\\SuaThongTin.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\DangNhap\\SuaThongTin.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\DangNhap\\SuaThongTin.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\DangNhap\\SuaThongTin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T12:10:53.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SanPham.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\SanPham.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\SanPham\\SanPham.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\SanPham.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\SanPham\\SanPham.cshtml",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-07T05:14:31.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Web.config",
+              "RelativeDocumentMoniker": "Shop_Vest\\Web.config",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Web.config",
+              "RelativeToolTip": "Shop_Vest\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-13T15:12:18.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ThemTaiKhoan.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\DangNhap\\ThemTaiKhoan.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\DangNhap\\ThemTaiKhoan.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\DangNhap\\ThemTaiKhoan.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\DangNhap\\ThemTaiKhoan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T12:14:33.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DanhSachNguoiDung.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\DangNhap\\DanhSachNguoiDung.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\DangNhap\\DanhSachNguoiDung.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\DangNhap\\DanhSachNguoiDung.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\DangNhap\\DanhSachNguoiDung.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T12:10:58.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SanPhamController.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\SanPhamController.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Controllers\\SanPhamController.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\SanPhamController.cs",
+              "RelativeToolTip": "Shop_Vest\\Controllers\\SanPhamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T14:26:46.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DangNhapController.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\DangNhapController.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Controllers\\DangNhapController.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Controllers\\DangNhapController.cs",
+              "RelativeToolTip": "Shop_Vest\\Controllers\\DangNhapController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAkwKIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T16:21:03.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "QuanLyCuaHang.designer.cs",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\QuanLyCuaHang.designer.cs",
+              "RelativeDocumentMoniker": "Shop_Vest\\Models\\QuanLyCuaHang.designer.cs",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Models\\QuanLyCuaHang.designer.cs",
+              "RelativeToolTip": "Shop_Vest\\Models\\QuanLyCuaHang.designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAjwEEAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T11:37:43.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ChiTietSanPham.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\ChiTietSanPham.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\SanPham\\ChiTietSanPham.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\ChiTietSanPham.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\SanPham\\ChiTietSanPham.cshtml",
+              "ViewState": "AgIAADYDAAAAAAAAAAAmwK0DAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T11:41:12.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ThongKeDoanhThu.cshtml",
+              "DocumentMoniker": "D:\\2001230724_HuynhMinhQuan\\LTWeb\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDoanhThu.cshtml",
+              "ToolTip": "D:\\2001230724_HuynhMinhQuan\\LTWeb\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDoanhThu.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:23:05.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DanhSachSuKien.cshtml",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\DanhSachSuKien.cshtml",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\SanPham\\DanhSachSuKien.cshtml",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\SanPham\\DanhSachSuKien.cshtml",
+              "RelativeToolTip": "Shop_Vest\\Views\\SanPham\\DanhSachSuKien.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T14:46:40.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ThongKeDonHang.cshtml",
+              "DocumentMoniker": "D:\\2001230724_HuynhMinhQuan\\LTWeb\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml",
+              "ToolTip": "D:\\2001230724_HuynhMinhQuan\\LTWeb\\Shop_Vest\\Shop_Vest\\Views\\QuanTri\\ThongKeDonHang.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-14T13:43:26.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "web.config",
+              "DocumentMoniker": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\web.config",
+              "RelativeDocumentMoniker": "Shop_Vest\\Views\\web.config",
+              "ToolTip": "C:\\LEARNING CODE\\Visual 2013\\L\u1EADp tr\u00ECnh web\\Shop_Vest1\\Shop_Vest\\Shop_Vest\\Shop_Vest\\Views\\web.config",
+              "RelativeToolTip": "Shop_Vest\\Views\\web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-13T15:12:03.501Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

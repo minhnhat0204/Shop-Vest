@@ -1,0 +1,168 @@
+﻿@{
+    ViewBag.Title = "Quản lý tài khoản";
+    Layout = "~/Views/_LayoutChung.cshtml"; 
+}
+@model List<Shop_Vest.Models.DANGNHAP>
+
+<style>
+    /* CSS cho bảng và khung */
+    .user-table-container {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        margin: 20px 0;
+    }
+
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 15px;
+    }
+
+    /* CSS cho bảng */
+    .user-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .user-table th {
+            background: #f8f9fa;
+            padding: 15px;
+            text-align: left;
+            border-bottom: 2px solid #dee2e6;
+            color: #333;
+        }
+
+        .user-table td {
+            padding: 15px;
+            border-bottom: 1px solid #dee2e6;
+            color: #666;
+            vertical-align: middle;
+        }
+
+        .user-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+    /* CSS cho Nút bấm (Dùng thẻ A giống nút) */
+    .btn-action {
+        padding: 8px 12px;
+        border-radius: 4px;
+        text-decoration: none;
+        color: white;
+        font-size: 14px;
+        margin-right: 5px;
+        display: inline-block;
+    }
+
+    .btn-add {
+        background-color: #28a745;
+        font-weight: bold;
+        padding: 10px 20px;
+    }
+    /* Nút thêm màu xanh lá */
+    .btn-edit {
+        background-color: #007bff;
+    }
+    /* Nút sửa màu xanh dương */
+    .btn-delete {
+        background-color: #dc3545;
+    }
+    /* Nút xóa màu đỏ */
+
+    .btn-action:hover {
+        opacity: 0.9;
+        color: white;
+        text-decoration: none;
+    }
+
+    /* Badge quyền */
+    .badge {
+        padding: 5px 10px;
+        border-radius: 12px;
+        font-size: 12px;
+        color: white;
+        font-weight: bold;
+    }
+
+    .badge-admin {
+        background-color: #dc3545;
+    }
+
+    .badge-staff {
+        background-color: #ffc107;
+        color: #333;
+    }
+
+    .badge-customer {
+        background-color: #28a745;
+    }
+</style>
+
+<div class="user-table-container">
+    <div class="page-header">
+        <h2><i class="fas fa-users"></i> Danh Sách Tài Khoản</h2>
+
+        <a href="@Url.Action("ThemTaiKhoan", "DangNhap")" class="btn-action btn-add">
+            <i class="fas fa-plus"></i> Thêm Tài Khoản
+        </a>
+    </div>
+
+    @if (TempData["ThongBao"] != null)
+    {
+        <div class="alert alert-success" style="padding: 15px; background: #d4edda; color: #155724; border-radius: 4px; margin-bottom: 20px;">
+            @TempData["ThongBao"]
+        </div>
+    }
+
+    <div class="table-responsive">
+        <table class="user-table">
+            <thead>
+                <tr>
+                    <th>Email</th>
+                    <th>Mật Khẩu</th>
+                    <th>Quyền</th>
+                    <th style="width: 200px;">Thao Tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.EMAIL</td>
+                            <td>@item.MATKHAU</td>
+                            <td>
+                                @if (item.QUYEN == "Admin")
+                                {<span class="badge badge-admin">@item.QUYEN</span> }
+                            else if (item.QUYEN == "Nhân Viên" || item.QUYEN == "Nhân viên")
+                            { <span class="badge badge-staff">@item.QUYEN</span> }
+                        else
+                        { <span class="badge badge-customer">@item.QUYEN</span>}
+                            </td>
+                            <td>
+                                <a href="@Url.Action("SuaThongTin", "DangNhap", new { id = item.MADN })" class="btn-action btn-edit">
+                                    <i class="fas fa-edit"></i> Sửa
+                                </a>
+
+                                <a href="@Url.Action("XoaNguoiDung", "DangNhap", new { id = item.MADN })" class="btn-action btn-delete" onclick="return confirm('Bạn có chắc muốn xóa tài khoản này?');">
+                                    <i class="fas fa-trash"></i> Xóa
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr><td colspan="4" style="text-align:center">Chưa có dữ liệu</td></tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
